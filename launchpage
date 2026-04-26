@@ -1,0 +1,16 @@
+<form id="form" class="subscribe" onsubmit="return false;">
+  <input id="email" name="email" type="email" placeholder="Seu melhor email" required aria-label="Email" />
+  <button class="submit" id="btn">Notificar-me</button>
+</form>
+
+<div class="msg" id="msg">Obrigado! Você será notificado quando lançarmos.</div>
+<div class="error" id="err">Por favor, insira um email válido.</div>
+
+<div class="socials" aria-label="Redes sociais">
+  <a href="mailto:support@weusesora.com" title="Email">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 6.5v11A2.5 2.5 0 0 0 5.5 20h13a2.5 2.5 0 0 0 2.5-2.5v-11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 6.5l-9 7.25L3 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    support@weusesora.com
+  </a>
+</div>
+
+<div class="small">Loungewear + aerolook — for every moment</div>
